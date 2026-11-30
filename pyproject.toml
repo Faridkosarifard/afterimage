@@ -3,7 +3,7 @@ requires = ["hatchling>=1.24"]
 build-backend = "hatchling.build"
 
 [project]
-name = "afterimage"
+name = "afterimage-gdpr"
 dynamic = ["version"]
 description = "Find every place a data subject can still be recovered in an Apache Iceberg lakehouse after a DELETE, and produce erasure evidence."
 readme = "README.md"
