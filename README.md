@@ -98,7 +98,8 @@ snapshot ids involved and, where countable, the number of matching rows.
 ## Quickstart
 
 ```bash
-pip install "afterimage @ git+https://github.com/Faridkosarifard/afterimage"
+pip install afterimage-gdpr
+# or from source: pip install "afterimage-gdpr @ git+https://github.com/Faridkosarifard/afterimage"
 
 # A salt keeps hashes in the report unlinkable for anyone who does not know it.
 # Store it in your secret manager; reuse it to re-derive hashes during an audit.
